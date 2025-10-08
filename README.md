@@ -77,3 +77,15 @@ docker compose exec -T mariadb mariadb -u"$MARIADB_USER" -p"$MARIADB_PASSWORD" "
 - [ ] Strong DB/root passwords  
 - [ ] Minimal plugins/themes only  
 - [ ] Regular `docker compose pull && up -d`  
+
+
+## Artifacts
+- `/docs/` step-by-step with screenshots
+- `/scripts/` repeatable automation
+- `/dashboards/` sample JSON/PBIX (if relevant)
+- `/templates/` redacted policies/SOPs
+
+---
+**Contact**  
+- Email: **suresh@echand.com**  
+- LinkedIn: **linkedin.com/in/sureshchand01**
